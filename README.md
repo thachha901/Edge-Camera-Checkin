@@ -4,9 +4,10 @@ A GPU-accelerated edge video analytics and automated check-in system designed fo
 
 ---
 
-## 1. Demo Video
+## 1. Demo
 
-> **[Demo Video Placeholder]** — Drag and drop your `.mp4` demo recording here in GitHub's web editor.
+<img width="1440" height="786" alt="Screenshot 2026-12-14 at 13 48 37" src="https://github.com/user-attachments/assets/afd2f45f-71ba-4a7f-947a-849f073d8dbc" />
+
 
 ---
 
