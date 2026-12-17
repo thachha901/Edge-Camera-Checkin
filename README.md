@@ -41,3 +41,9 @@ Edge-Camera-Checkin/
 ├── face-engine/        # Feature extraction & vector matching service
 └── face-attributes/    # Auxiliary face attribute models
 ```
+
+---
+
+## 5. Code Availability & Contact
+
+The full source code is not published in this repository. For a walkthrough, a live demo, or work inquiries, contact **thachha901@gmail.com**.
